@@ -1,0 +1,4 @@
+# Build output (published as GitHub release assets instead)
+*.exe
+*.streamDeckPlugin
+streamdeck/com.halfsnap.controls.sdPlugin/
